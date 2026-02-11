@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "123151245",
+      "numder": "12345678"
+    },
+    {
+      "id": "55db",
+      "name": "Abdurahman Hakimjanovк",
+      "email": "hakimjanovabdurahman1@gmail.com",
+      "number": "1234565"
+    }
+  ]
+}
